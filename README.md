@@ -80,6 +80,9 @@ See [`demo_madridFines.ipynb`](./demo_madridFines.ipynb) for a full walk-through
 
 ---
 
+<img width="1003" height="501" alt="EVOLUCION DEMO" src="https://github.com/user-attachments/assets/64943931-b42e-4b42-8894-00feca15ec60" />
+
+
 ## 🧪 Tests
 
 ```bash
